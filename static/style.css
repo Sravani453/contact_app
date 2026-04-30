@@ -1,0 +1,31 @@
+body {
+    background: linear-gradient(to right, #e3f2fd, #f8f9fa);
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+input {
+    border-radius: 8px !important;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+}
